@@ -20,7 +20,7 @@ VPATH=./
 
 
 $(PRODUCT): $(OBJECTS)
-	$(F03) $(FLFLAGS) -o  $@ $^
+	$(F03) -o  $@ $^ $(FLFLAGS) 
 
 %.o: %.f03
 	$(F03) -c $(FCFLAGS) -o $@ $<
